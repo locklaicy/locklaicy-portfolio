@@ -1,0 +1,79 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" { /* Light theme */
+  name: "lightcy";
+  default: true;
+  prefersdark: false;
+  color-scheme: "light";
+  --color-base-100: oklch(91.6% 0.090 299.500);
+  --color-base-200: oklch(83% 0.179 298.400);
+  --color-base-300: oklch(74.8% 0.297 287.600);
+  --color-base-content: oklch(21% 0.006 304.600);
+  --color-primary: oklch(63.5% 0.335 293.800);
+  --color-primary-content: oklch(5.8% 0.029 292.700);
+  --color-secondary: oklch(81.8% 0.151 89.400);
+  --color-secondary-content: oklch(24.7% 0.041 342.258);
+  --color-accent: oklch(69.3% 0.143 17.900);
+  --color-accent-content: oklch(22.9% 0.132 2.600);
+  --color-neutral: oklch(41.9% 0.051 305.800);
+  --color-neutral-content: oklch(92% 0.271 286.320);
+  --color-info: oklch(74% 0.16 232.661);
+  --color-info-content: oklch(29% 0.066 243.157);
+  --color-success: oklch(63.3% 0.343 140);
+  --color-success-content: oklch(37% 0.077 168.94);
+  --color-warning: oklch(51% 0.064 102.500);
+  --color-warning-content: oklch(31.3% 0.017 45.904);
+  --color-error: oklch(47.4% 0.194 13.428);
+  --color-error-content: oklch(27% 0.105 12.094);
+  --radius-selector: 1rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.25rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+
+
+@plugin "daisyui/theme" { /* Dark theme */
+  name: "darkcy";
+  default: false;
+  prefersdark: true;
+  color-scheme: "dark";
+  --color-base-100: oklch(14% 0.086 288.200);
+  --color-base-200: oklch(20% 0.071 285.300);
+  --color-base-300: oklch(26% 0.093 292.700);
+  --color-base-content: oklch(97% 0 0);
+  --color-primary: oklch(31.2% 0.284 302.400);
+  --color-primary-content: oklch(98% 0.003 247.858);
+  --color-secondary: oklch(45.5% 0.083 82.600);
+  --color-secondary-content: oklch(100% 0 0);
+  --color-accent: oklch(55.8% 0.143 3.700);
+  --color-accent-content: oklch(98% 0.019 200.873);
+  --color-neutral: oklch(80.5% 0.235 287);
+  --color-neutral-content: oklch(4% 0.102 276.200);
+  --color-info: oklch(74% 0.16 232.661);
+  --color-info-content: oklch(29% 0.066 243.157);
+  --color-success: oklch(77% 0.251 161);
+  --color-success-content: oklch(27% 0.046 192.524);
+  --color-warning: oklch(81.5% 0.151 67.300);
+  --color-warning-content: oklch(26% 0.079 36.259);
+  --color-error: oklch(71% 0.202 25.800);
+  --color-error-content: oklch(28% 0.109 3.907);
+  --radius-selector: 1rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.25rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+
+body {
+  font-family: 'Albert Sans Variable', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
