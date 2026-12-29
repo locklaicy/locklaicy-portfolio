@@ -7,9 +7,12 @@ export default defineConfig({
   build: {
     rolldownOptions: {
       input: {
-        index: 'index.html',
-        jeu: 'jeu.html',
-        contact: 'contact.html',
+        index: './index.html',
+        projects: './projects.html',
+        contact: './contact.html',
+        artworks: './artworks.html',
+        videos: './videos.html',
+        others: './others.html',
       },
     },
   },
